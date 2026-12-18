@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable
+      - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
         with:
           components: rustfmt, clippy
           targets: thumbv7em-none-eabihf
@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: dtolnay/rust-toolchain@3c45e25d888f9d61848f1523f538434082f18e6c # 1.81.0
+      - uses: dtolnay/rust-toolchain@02a93131b67b39d2dee31ec2368c6bb99a3f203e # 1.81.0
       - run: cargo test -p fastbase91-core --no-default-features
       - run: cargo test -p fastbase91-core --no-default-features --features alloc
 
